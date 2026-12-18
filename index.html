@@ -33,14 +33,14 @@ img{display:block;max-width:100%;height:auto}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 section{padding:88px 0}
 
-/* top + header */
-.top{background:var(--wine2);color:#f3dcc4;font-size:14px}
-.top .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;padding-block:8px}
-.top a{text-decoration:none;color:#f3dcc4}
+/* header */
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;gap:20px;min-height:90px}
+header .wrap{display:flex;align-items:center;gap:20px}
 .logo{display:block;flex:none;line-height:0}
-.logo img{height:78px;width:auto;margin-block:6px}
+header .logo img{height:120px;width:auto;margin-block:8px;transition:height .35s ease,margin .35s ease}
+header.small .logo img{height:62px;margin-block:5px}
+header{transition:box-shadow .35s}header.small{box-shadow:0 6px 24px #4a0a1f1f}
+@media(max-width:600px){header .logo img{height:92px}header.small .logo img{height:52px}}
 header .logo img:last-child{display:none}
 :root[data-theme=dark] header .logo img:first-child{display:none}:root[data-theme=dark] header .logo img:last-child{display:block}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) header .logo img:first-child{display:none}:root:not([data-theme=light]) header .logo img:last-child{display:block}}
@@ -60,7 +60,7 @@ nav a{padding:6px 2px;border-bottom:2px solid transparent}nav a[aria-current=tru
 .hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 14px}
 .hero small{color:var(--mute);font-size:15px}
 .portrait{position:relative}
-.portrait img{border-radius:220px 220px 20px 20px;border:3px solid var(--gold);aspect-ratio:4/5;object-fit:cover;width:100%}
+.portrait img{aspect-ratio:4/5;object-fit:cover;width:100%}
 .portrait figcaption{position:absolute;left:-24px;bottom:28px;background:var(--wine);color:#fff;padding:16px 22px;border-radius:14px;box-shadow:0 14px 30px #0004;max-width:80%}
 .portrait figcaption b{display:block;font:600 30px "Great Vibes",cursive;color:#f1cf86}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.portrait{max-width:440px;margin:0 auto}.portrait figcaption{left:12px}}
@@ -92,7 +92,7 @@ nav a{padding:6px 2px;border-bottom:2px solid transparent}nav a[aria-current=tru
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
 .split.rev>:first-child{order:2}
 @media(max-width:860px){.split{grid-template-columns:1fr}.split.rev>:first-child{order:0}}
-.split img{border-radius:20px;border:1px solid var(--line)}
+.split img{border-radius:20px;border:1px solid var(--line);width:100%}
 .checks{list-style:none;padding:0;margin:24px 0}
 .checks li{position:relative;padding:0 0 14px 38px}
 .checks li::before{content:"";position:absolute;left:0;top:3px;width:24px;height:24px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%232a0f18' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
@@ -180,15 +180,35 @@ footer ul{list-style:none;padding:0;margin:0}footer li{padding:3px 0}
 footer a{text-decoration:none}footer a:hover{color:#f1cf86}
 footer .logo img{height:110px}
 .legal{border-top:1px solid #ffffff22;margin-top:40px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+
+/* Animationen */
+@keyframes up{from{opacity:0;transform:translateY(34px)}}
+@keyframes zoomIn{from{opacity:0;transform:scale(1.12)}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 #c99a3c00}50%{box-shadow:0 0 0 10px #c99a3c22}}
+.hero h1,.hero .kick,.hero .lead,.hero .btns,.hero small{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .kick{animation-delay:.05s}.hero h1{animation-delay:.15s}.hero .lead{animation-delay:.35s}.hero .btns{animation-delay:.5s}.hero small{animation-delay:.65s}
+.portrait{overflow:visible}.portrait .ph{border-radius:220px 220px 20px 20px;overflow:hidden;animation:zoomIn 1.4s cubic-bezier(.2,.7,.2,1) both}
+.portrait .ph img{border:0;border-radius:0;will-change:transform}
+.portrait .ph{border:3px solid var(--gold)}
+.portrait figcaption{animation:up .9s .8s cubic-bezier(.2,.7,.2,1) both}
+.js .rv{opacity:0;transform:translateY(40px) scale(.98);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.zoom{transform:scale(.9)}.js .rv.zoom.in{transform:none}
+.card,.stat{transition:transform .35s,box-shadow .35s,border-color .35s}
+.card:hover,.stat:hover{transform:translateY(-6px);box-shadow:0 18px 40px #4a0a1f1f;border-color:var(--gold)}
+.zoombox{overflow:hidden;border-radius:20px}.zoombox img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.zoombox:hover img{transform:scale(1.06)}
+.gallery a{overflow:hidden}.gallery img{transition:transform .6s}.gallery a:hover img{transform:scale(1.05) rotate(-.5deg)}
+.btn{position:relative;overflow:hidden;transition:background .2s,transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px #4a0a1f33}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff55 50%,transparent 70%);transform:translateX(-120%)}
+.btn:hover::after{transform:translateX(120%);transition:transform .7s}
+.steps li.on{animation:glow 2.4s infinite}
+.pillar svg{transition:transform .5s}.pillar:hover svg{transform:scale(1.15) rotate(-6deg)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-
-<div class="top"><div class="wrap">
-  <span>Lebensraum für Frauen · Immobilienwissen, das Frauen stärkt</span>
-  <a href="https://www.instagram.com/andreakopf_lebensraum/">Instagram: @andreakopf_lebensraum</a>
-</div></div>
 
 <header><div class="wrap">
   <a class="logo" href="#start"><img src="img/logo.png" alt="Lebensraum für Frauen – Start" width="700" height="540"><img src="img/logo-hell.png" alt="" width="700" height="540"></a>
@@ -214,7 +234,7 @@ footer .logo img{height:110px}
     <small>Wissen teilen. Frauen vernetzen. Chancen erkennen &amp; Vermögen aufbauen. Selbstbestimmt leben.</small>
   </div>
   <figure class="portrait">
-    <img src="img/andrea.jpg" alt="Andrea Kopf, Gründerin von Lebensraum für Frauen" width="740" height="1440">
+    <div class="ph"><img src="img/andrea.jpg" alt="Andrea Kopf, Gründerin von Lebensraum für Frauen" width="740" height="1440"></div>
     <figcaption><b>Hallo, ich bin Andrea.</b>Die Gründerin von Lebensraum.</figcaption>
   </figure>
 </div></section>
@@ -226,7 +246,7 @@ footer .logo img{height:110px}
 
 <section id="ueber-mich" style="background:var(--bg2)"><div class="wrap">
   <div class="split">
-    <img src="img/vision.jpg" alt="Lebensraum für Frauen – Meine Vision: Frauen stärken, Lebensräume schaffen, Möglichkeiten eröffnen" width="700" height="700" loading="lazy">
+    <div class="zoombox rv zoom"><img src="img/vision.jpg" alt="Lebensraum für Frauen – Meine Vision: Frauen stärken, Lebensräume schaffen, Möglichkeiten eröffnen" width="700" height="700" loading="lazy"></div>
     <div>
       <span class="kick">Über mich</span>
       <h2>Meine Erfahrung. Dein Mehrwert.</h2>
@@ -291,7 +311,7 @@ footer .logo img{height:110px}
     </ul>
     <a class="btn" href="#luecken">Die Zahlen dahinter</a>
   </div>
-  <img src="img/andrea2.jpg" alt="Andrea Kopf lächelnd im hellen Pullover" width="620" height="1550" loading="lazy" style="max-height:620px;object-fit:cover;object-position:top;width:100%">
+  <div class="zoombox rv zoom"><img src="img/andrea2.jpg" alt="Andrea Kopf lächelnd im hellen Pullover" width="620" height="1550" loading="lazy" style="max-height:620px;object-fit:cover;object-position:top;width:100%"></div>
 </div></section>
 
 <section id="luecken"><div class="wrap">
@@ -320,7 +340,7 @@ footer .logo img{height:110px}
     </ul>
     <div class="note"><b>Kenne deine Grenzen!</b>Arbeiten an Statik, Elektrik, Gas und Wasser gehören in professionelle Hände.</div>
   </div>
-  <img src="img/muskelhypothek.jpg" alt="Andrea Kopf mit Hammer und Meißel bei der Renovierung" width="700" height="874" loading="lazy">
+  <div class="zoombox rv zoom"><img src="img/muskelhypothek.jpg" alt="Andrea Kopf mit Hammer und Meißel bei der Renovierung" width="700" height="874" loading="lazy"></div>
 </div></section>
 
 <section id="own-grow-live"><div class="wrap">
@@ -396,6 +416,25 @@ footer .logo img{height:110px}
 </div></footer>
 
 <script>
+{
+// Logo wird beim Runterscrollen kleiner
+const hd=document.querySelector('header');
+const sz=()=>hd.classList.toggle('small',scrollY>40);addEventListener('scroll',sz,{passive:true});sz();
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.documentElement.classList.add('js');
+// Elemente erscheinen beim Scrollen, Kachelgruppen nacheinander
+const pick='main section h2,main section .center .lead,main section .kick,.grid3>*,.stats>*,.steps li,.faq details,.split>div,.note,.facts li,.checks li,.gallery a,.contact,.phase';
+document.querySelectorAll(pick).forEach(el=>{if(el.closest('.hero'))return;el.classList.add('rv');
+  const sib=[...el.parentElement.children].filter(x=>x.matches(pick));const i=sib.indexOf(el);if(i>0)el.style.setProperty('--d',Math.min(i,8)*0.09+'s')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.matches('.stat'))count(e.target.querySelector('strong'))}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// Zahlen zählen hoch
+function count(el){if(!el||calm)return;const fin=el.textContent,m=fin.match(/[\d,]+/);if(!m)return;const dec=(m[0].split(',')[1]||'').length,to=parseFloat(m[0].replace(',','.'));const t0=performance.now();
+  const tick=t=>{const k=Math.min(1,(t-t0)/1400),v=to*(1-(1-k)**3);el.textContent=fin.replace(m[0],v.toFixed(dec).replace('.',','));k<1?requestAnimationFrame(tick):el.textContent=fin};requestAnimationFrame(tick)}
+// Porträt bewegt sich leicht mit (Parallax)
+const ph=document.querySelector('.portrait .ph img');
+if(ph&&!calm)addEventListener('scroll',()=>requestAnimationFrame(()=>{const y=Math.min(scrollY,700);ph.style.transform=`scale(${1+y/3500}) translateY(${y*.06}px)`}),{passive:true});
+}
 {
 // Kontaktformular → Formular-Dienst FormSubmit (formsubmit.co). Anfragen kommen als E-Mail bei Andrea an, "Antworten" geht direkt an die Absenderin.
 // HIER Andreas E-Mail eintragen, z. B. 'kontakt@beispiel.de'. Beim ersten Absenden schickt FormSubmit ihr einmalig eine Bestätigungs-Mail.
