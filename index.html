@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lebensraum für Frauen – Andrea Kopf</title>
+<meta name="claude:search" content="Website für Lebensraum für Frauen: Immobilienwissen, das Frauen stärkt. Eine einseitige Webseite in Bordeaux und Gold mit Vorstellung der Gründerin, den 11 Schritten zur eigenen Immobilie, Zahlen zu den finanziellen Lücken von Frauen, Eigenleistung, Own Grow Live, Fragen und Instagram-Beiträgen. Ähnlich einer Landingpage oder Beraterinnen-Homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf4ef,#1c0710);--bg2:light-dark(#f4e3dc,#2a0c18);--card:light-dark(#fff,#2f0f1c);
+--ink:light-dark(#2a0f18,#f6e9e2);--mute:light-dark(#6d4a55,#cfb4ba);
+--wine:#6e1230;--wine2:#4a0a1f;--gold:#c99a3c;--gold2:light-dark(#a87b22,#e2bb63);--line:light-dark(#ead3c8,#4a1c2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker div{animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.08;margin:0 0 .5em;color:inherit}
+h1{font-size:clamp(38px,5.4vw,62px)}h2{font-size:clamp(32px,4vw,48px)}h3{font-size:25px}
+p{margin:0 0 1em}a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.script{font-family:"Great Vibes",cursive;font-weight:400;color:var(--gold2)}
+.kick{display:block;font-weight:600;color:var(--gold2);margin-bottom:10px;font-size:16px}
+.lead{font-size:19px;color:var(--mute);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--wine);background:var(--wine);color:#fff;transition:background .2s}
+.btn:hover{background:var(--wine2)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--gold)}
+.btn.wa{background:#1f8f5a;border-color:#1f8f5a;gap:8px}.btn.wa:hover{background:#176f46}.btn.wa svg{width:22px;height:22px}
+.btn.goldbtn{background:var(--gold);border-color:var(--gold);color:#2a0f18}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+section{padding:88px 0}
+
+/* top + header */
+.top{background:var(--wine2);color:#f3dcc4;font-size:14px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;padding-block:8px}
+.top a{text-decoration:none;color:#f3dcc4}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:90px}
+.logo{display:block;flex:none;line-height:0}
+.logo img{height:78px;width:auto;margin-block:6px}
+header .logo img:last-child{display:none}
+:root[data-theme=dark] header .logo img:first-child{display:none}:root[data-theme=dark] header .logo img:last-child{display:block}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) header .logo img:first-child{display:none}:root:not([data-theme=light]) header .logo img:last-child{display:block}}
+nav{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:16px;white-space:nowrap}
+nav a{text-decoration:none}nav a:hover{color:var(--gold2)}
+header .btn{min-height:44px;padding:8px 20px}
+nav a{padding:6px 2px;border-bottom:2px solid transparent}nav a[aria-current=true]{color:var(--gold2);border-color:var(--gold)}
+@media(max-width:1280px){header .wrap{flex-wrap:wrap;row-gap:0}header .btn{margin-left:auto}nav{order:3;width:calc(100% + 40px);margin:0 -20px;padding:0 20px 6px;overflow-x:auto;gap:24px;scrollbar-width:none}nav a{flex:none;min-height:44px;display:flex;align-items:center}}
+@media(max-width:480px){header .btn{display:none}}
+@media(max-width:1280px){html{scroll-padding-top:150px}}
+.crumb{font-size:14px;color:var(--mute);padding-top:22px}
+
+/* hero */
+.hero{padding:30px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
+.hero h1 .script{display:block;font-size:1.05em;line-height:1.1;margin-top:.1em}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 14px}
+.hero small{color:var(--mute);font-size:15px}
+.portrait{position:relative}
+.portrait img{border-radius:220px 220px 20px 20px;border:3px solid var(--gold);aspect-ratio:4/5;object-fit:cover;width:100%}
+.portrait figcaption{position:absolute;left:-24px;bottom:28px;background:var(--wine);color:#fff;padding:16px 22px;border-radius:14px;box-shadow:0 14px 30px #0004;max-width:80%}
+.portrait figcaption b{display:block;font:600 30px "Great Vibes",cursive;color:#f1cf86}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.portrait{max-width:440px;margin:0 auto}.portrait figcaption{left:12px}}
+
+/* ticker */
+.ticker{background:var(--wine);color:#f6e6cf;overflow:hidden;padding:16px 0;border-block:2px solid var(--gold)}
+.ticker div{display:flex;gap:48px;width:max-content;animation:run 40s linear infinite;font:600 20px "Cormorant Garamond",serif}
+.ticker span::after{content:"♡";color:var(--gold);margin-left:48px}
+@keyframes run{to{transform:translateX(-50%)}}
+
+/* cards */
+.grid3,.quotes{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:40px}
+/* 3 Kacheln: breit nebeneinander, mittel als 1 große + 2 kleine, schmal untereinander – nie eine einzelne Kachel allein */
+@media(min-width:600px){.grid3,.quotes{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3>:first-child,.quotes>:first-child{grid-column:1/-1}}
+@media(min-width:960px){.grid3,.quotes{grid-template-columns:repeat(3,minmax(0,1fr))}.grid3>:first-child,.quotes>:first-child{grid-column:auto}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{padding:8px 0;border-bottom:1px solid var(--line)}
+.card li:last-child{border:0}
+.prio li{display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+.prio li b{color:var(--wine);font-family:"Cormorant Garamond",serif;font-size:22px}
+:root[data-theme=dark] .prio li b{color:#f1cf86}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .prio li b{color:#f1cf86}}
+.prio li span{grid-column:2;color:var(--mute)}
+.ico{width:34px;height:34px;color:var(--gold2)}
+.center{text-align:center}.center .lead{margin-inline:auto}
+
+/* split */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.split.rev>:first-child{order:2}
+@media(max-width:860px){.split{grid-template-columns:1fr}.split.rev>:first-child{order:0}}
+.split img{border-radius:20px;border:1px solid var(--line)}
+.checks{list-style:none;padding:0;margin:24px 0}
+.checks li{position:relative;padding:0 0 14px 38px}
+.checks li::before{content:"";position:absolute;left:0;top:3px;width:24px;height:24px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%232a0f18' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.note{background:var(--bg2);border-left:4px solid var(--wine);border-radius:12px;padding:20px 24px;margin:24px 0}
+.note b{display:block;font:700 22px "Cormorant Garamond",serif;margin-bottom:4px}
+
+/* dark band */
+.band{background:radial-gradient(ellipse at 50% 0,#861a3d,var(--wine2) 70%);color:#f8ece4}
+.band .kick{color:#f1cf86}.band .lead{color:#e6c9c9}
+.band h2 em{font-style:italic;color:#f1cf86}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:center;background:#ffffff10;border:1px solid #c99a3c66;border-radius:14px;padding:16px 18px;font-weight:600}
+.steps li::before{content:counter(s,decimal-leading-zero);flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(#f1cf86,#b8862b);color:#3a0a1a;font:700 18px "Cormorant Garamond",serif}
+.steps li.on{background:#c99a3c33;border-color:#f1cf86}
+.phase{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:34px}
+.pill{border:1px solid #f1cf86;color:#f1cf86;border-radius:999px;padding:6px 16px;font-size:15px;font-weight:600}
+
+/* stats */
+.stats{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:44px}
+@media(min-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1100px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;border-top:4px solid var(--gold)}
+.stat strong{display:block;font:700 clamp(48px,5vw,64px)/1 "Cormorant Garamond",serif;color:var(--wine);margin:6px 0 12px}
+:root[data-theme=dark] .stat strong{color:#f1cf86}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stat strong{color:#f1cf86}}
+.stat h3{font-size:22px;margin:0}
+.stat small{display:block;margin-top:12px;color:var(--mute);font-size:14px;font-style:italic}
+
+/* pillars */
+.pillar{text-align:center;padding:38px 30px}
+.pillar svg{width:56px;height:56px;color:var(--gold2);margin:0 auto 10px}
+.pillar h3{font-size:40px;color:var(--wine);margin-bottom:4px;letter-spacing:.04em}
+:root[data-theme=dark] .pillar h3{color:#f1cf86}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pillar h3{color:#f1cf86}}
+.pillar p.sub{font-weight:700}
+.pillar p:last-child{color:var(--mute);margin:0}
+
+/* about */
+.facts{list-style:none;padding:0;margin:24px 0}
+.facts li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-weight:600}
+.facts svg{flex:none;width:28px;height:28px;color:var(--gold2)}
+
+/* quotes */
+blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px}
+blockquote p{font:600 30px/1.2 "Cormorant Garamond",serif;margin-bottom:12px}
+blockquote p::before{content:"“";display:block;font-size:64px;line-height:.6;color:var(--gold)}
+blockquote cite{font-style:normal;color:var(--mute);font-size:15px}
+
+/* faq */
+.faq{max-width:860px;margin:40px auto 0}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;font:700 22px "Cormorant Garamond",serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold2);font:400 22px sans-serif}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding-right:40px}
+
+/* gallery */
+.gallery{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 18px;margin-top:36px}
+.gallery a{flex:0 0 min(78vw,280px);scroll-snap-align:start;text-decoration:none}
+.gallery img{border-radius:14px;aspect-ratio:4/5;object-fit:cover;width:100%;border:1px solid var(--line)}
+.gallery span{display:block;font-size:15px;color:var(--mute);margin-top:8px}
+.gnav{display:flex;gap:10px;justify-content:flex-end}
+.gnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+
+/* cta */
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+@media(max-width:860px){.cta .wrap{grid-template-columns:1fr}}
+.contact{background:#ffffff12;border:1px solid #f1cf8666;border-radius:20px;padding:30px}
+.contact h3{margin:0 0 12px;color:#fff}
+.contact label{display:block;font-size:15px;font-weight:600;color:#f3dcd4;margin:14px 0 6px}
+.contact input,.contact select,.contact textarea{width:100%;font:inherit;font-size:16px;color:#2a0f18;background:#fffaf6;border:1px solid #f1cf8688;border-radius:10px;padding:12px 14px;min-height:48px}
+.contact textarea{resize:vertical}
+.contact .ok{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;margin:18px 0}
+.contact .ok input{width:22px;min-height:22px;height:22px;flex:none;margin:1px 0 0;accent-color:var(--gold)}
+.contact button{width:100%;cursor:pointer;font:inherit;font-weight:700}
+.contact [aria-invalid=true]{border-color:#ff9a9a;box-shadow:0 0 0 2px #ff9a9a66}
+.contact .msg{margin:14px 0 0;font-size:15px}.contact .msg:empty{display:none}
+
+footer{background:var(--wine2);color:#e9d2cb;padding:56px 0 28px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px}
+footer h4{font:700 20px "Cormorant Garamond",serif;color:#f1cf86;margin:0 0 10px}
+footer ul{list-style:none;padding:0;margin:0}footer li{padding:3px 0}
+footer a{text-decoration:none}footer a:hover{color:#f1cf86}
+footer .logo img{height:110px}
+.legal{border-top:1px solid #ffffff22;margin-top:40px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+
+<div class="top"><div class="wrap">
+  <span>Lebensraum für Frauen · Immobilienwissen, das Frauen stärkt</span>
+  <a href="https://www.instagram.com/andreakopf_lebensraum/">Instagram: @andreakopf_lebensraum</a>
+</div></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#start"><img src="img/logo.png" alt="Lebensraum für Frauen – Start" width="700" height="540"><img src="img/logo-hell.png" alt="" width="700" height="540"></a>
+  <nav aria-label="Hauptnavigation">
+    <a href="#start">Start</a><a href="#ueber-mich">Über mich</a><a href="#ziele">11 Schritte</a><a href="#wissen">Wissen</a><a href="#own-grow-live">Own · Grow · Live</a><a href="#fragen">Fragen</a><a href="#instagram">Instagram</a><a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="btn" href="#kontakt">Kontakt aufnehmen</a>
+</div></header>
+
+<main id="start">
+<div class="wrap crumb">Start / Immobilienwissen für Frauen</div>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="kick">Lebensraum für Frauen · mit Andrea Kopf</span>
+    <h1>Immobilienwissen, das Frauen stärkt.<span class="script">Träumst du noch – oder machst du schon?</span></h1>
+    <p class="lead">Ich mache Immobilienwissen verständlich, gebe Orientierung beim Kauf, Verkauf und Vermieten und ermutige Frauen, eigenes Vermögen aufzubauen. Verständlich. Praxisnah. Auf Augenhöhe.</p>
+    <div class="btns">
+      <a class="btn" href="#kontakt">Nachricht schreiben</a>
+      <a class="btn wa" id="whatsapp" href="#kontakt"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2z"/></svg>WhatsApp-Kanal beitreten</a>
+      <a class="btn ghost" href="#schritte">Die 11 Schritte ansehen</a>
+    </div>
+    <small>Wissen teilen. Frauen vernetzen. Chancen erkennen &amp; Vermögen aufbauen. Selbstbestimmt leben.</small>
+  </div>
+  <figure class="portrait">
+    <img src="img/andrea.jpg" alt="Andrea Kopf, Gründerin von Lebensraum für Frauen" width="740" height="1440">
+    <figcaption><b>Hallo, ich bin Andrea.</b>Die Gründerin von Lebensraum.</figcaption>
+  </figure>
+</div></section>
+
+<div class="ticker" aria-hidden="true"><div>
+  <span>Immobilienwissen verständlich erklärt</span><span>Frauen stärken &amp; vernetzen</span><span>Chancen erkennen &amp; Vermögen aufbauen</span><span>Selbstbestimmt leben</span><span>Wissen teilen &amp; gemeinsam wachsen</span>
+  <span>Immobilienwissen verständlich erklärt</span><span>Frauen stärken &amp; vernetzen</span><span>Chancen erkennen &amp; Vermögen aufbauen</span><span>Selbstbestimmt leben</span><span>Wissen teilen &amp; gemeinsam wachsen</span>
+</div></div>
+
+<section id="ueber-mich" style="background:var(--bg2)"><div class="wrap">
+  <div class="split">
+    <img src="img/vision.jpg" alt="Lebensraum für Frauen – Meine Vision: Frauen stärken, Lebensräume schaffen, Möglichkeiten eröffnen" width="700" height="700" loading="lazy">
+    <div>
+      <span class="kick">Über mich</span>
+      <h2>Meine Erfahrung. Dein Mehrwert.</h2>
+      <p class="lead">Ich bin Andrea Kopf, Gründerin von Lebensraum für Frauen. Heute verbinde ich mein Wissen, meine Erfahrungen und meine Werte zu einer Vision: Lebensraum für Frauen.</p>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/></svg>Über 25 Jahre Erfahrung in der Finanzwelt</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M14 14c3 0 8 1 8 6"/></svg>Langjährige Führungserfahrung</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9H3z"/><path d="M10 20v-5h4v5"/></svg>Eigene Immobilienerfahrung</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Leidenschaft für Frauenförderung</li>
+      </ul>
+      <p><b>Meine Vision:</b> Eine Gemeinschaft von Frauen, die ihr Wissen teilen, sich gegenseitig unterstützen und gemeinsam wachsen. <span class="script" style="font-size:30px">Gestalten wir unsere Zukunft gemeinsam!</span></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="ziele"><div class="wrap">
+  <div class="center">
+    <span class="kick">Phase 1 – Ziele definieren</span>
+    <h2>Was ist dein Immobilientraum?</h2>
+    <p class="lead">Bevor du eine Immobilie suchst, finde heraus, welches Leben du führen möchtest. Diese drei Fragen stehen am Anfang.</p>
+  </div>
+  <div class="grid3">
+    <div class="card"><h3>Was möchtest du erreichen?</h3><ul>
+      <li>Ein eigenes Zuhause?</li><li>Eine sichere Altersvorsorge?</li><li>Zusätzliche Mieteinnahmen?</li><li>Mehr finanzielle Unabhängigkeit?</li><li>Einen Rückzugsort für dich und deine Familie?</li></ul></div>
+    <div class="card"><h3>Wie möchtest du leben?</h3><ul>
+      <li>Stadt oder Land?</li><li>Wohnung oder Haus?</li><li>Garten oder Dachterrasse?</li><li>Allein, mit Partner oder Familie?</li><li>Heute schon an morgen denken?</li></ul></div>
+    <div class="card prio"><h3>Definiere deine Prioritäten</h3><ul>
+      <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.5 3.5L17 9"/></svg><b>Must-have</b><span>Was ist für dich unverzichtbar?</span></li>
+      <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><b>Nice-to-have</b><span>Was wäre schön, ist aber kein Muss?</span></li>
+      <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8.5 8.5l7 7M15.5 8.5l-7 7"/></svg><b>No-Go</b><span>Was kommt für dich nicht infrage?</span></li></ul></div>
+  </div>
+</div></section>
+
+<section id="schritte" class="band"><div class="wrap">
+  <div class="center">
+    <span class="kick">Dein Weg</span>
+    <h2>In 11 Schritten <em>zur eigenen Immobilie</em></h2>
+    <p class="lead">Dein Schlüssel zur finanziellen Selbstbestimmung: 11 Schritte, die dich sicher zur eigenen Immobilie begleiten. Verständlich. Praxisnah. Auf Augenhöhe.</p>
+  </div>
+  <ol class="steps">
+    <li class="on">Ziele definieren</li><li>Finanzielle Möglichkeiten prüfen</li><li>Finanzierung vorbereiten</li><li>Immobilie suchen</li>
+    <li>Immobilie besichtigen</li><li>Unterlagen prüfen</li><li>Kaufpreis verhandeln</li><li>Finanzierung abschließen</li>
+    <li>Notariellen Kaufvertrag abschließen</li><li>Kaufpreis zahlen und Immobilie übernehmen</li><li>Eigentümerin werden</li>
+  </ol>
+  <div class="phase">
+    <span class="pill">Phase 1 – Ziele definieren: jetzt auf Instagram</span>
+    <span class="pill">Demnächst: Phase 2</span>
+  </div>
+  <p class="lead" style="margin-top:26px">Du musst heute noch nicht wissen, wie du deinen Immobilientraum finanzierst. Aber du solltest wissen, wofür du losgehen möchtest.</p>
+</div></section>
+
+<section id="wissen" style="background:var(--bg2)"><div class="wrap split">
+  <div>
+    <span class="kick">Warum Immobilien?</span>
+    <h2>Warum jede Frau sich mit Immobilien beschäftigen sollte</h2>
+    <p class="lead">Immobilien sind mehr als vier Wände – sie sind ein starker Baustein für finanzielle Unabhängigkeit und Selbstbestimmung.</p>
+    <p>Gerade für Frauen eröffnen sie langfristige Sicherheit, Gestaltungsspielraum und echte Freiheit im Leben.</p>
+    <ul class="checks">
+      <li><b>Freiheit, Sicherheit und Gestaltungsspielraum</b> – für dich und deine Familie.</li>
+      <li><b>Ein Schlüssel zu mehr Freiheit</b> – eigenes Vermögen statt Abhängigkeit.</li>
+      <li><b>Ein Schlüssel zu mehr Selbstbestimmung</b> – du triffst die Entscheidungen.</li>
+    </ul>
+    <a class="btn" href="#luecken">Die Zahlen dahinter</a>
+  </div>
+  <img src="img/andrea2.jpg" alt="Andrea Kopf lächelnd im hellen Pullover" width="620" height="1550" loading="lazy" style="max-height:620px;object-fit:cover;object-position:top;width:100%">
+</div></section>
+
+<section id="luecken"><div class="wrap">
+  <div class="center">
+    <span class="kick">Wusstest du?</span>
+    <h2>Die finanziellen Lücken der Frauen</h2>
+    <p class="lead">Frauen haben in Deutschland noch immer deutlich geringere Einkommen, Renten und Vermögen als Männer. Wissen schafft Perspektiven – finanzielle Selbstbestimmung beginnt mit dir.</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><h3>Gender Pay Gap</h3><strong>16 %</strong><p>Frauen verdienten 2025 im Durchschnitt 16 % weniger brutto pro Stunde als Männer.</p><small>Quelle: Destatis, 2025</small></div>
+    <div class="stat"><h3>Gender Pension Gap</h3><strong>24,2 %</strong><p>So viel niedriger waren die Alterseinkünfte von Frauen laut Erhebung 2025. Ohne Hinterbliebenenrenten: 36 %.</p><small>Quelle: Destatis, EU-SILC 2025</small></div>
+    <div class="stat"><h3>Gender Care Gap</h3><strong>43,4 %</strong><p>Frauen leisten mehr unbezahlte Sorgearbeit als Männer.</p><small>Quelle: Destatis, Zeitverwendungserhebung 2022, revidiert 2025</small></div>
+    <div class="stat"><h3>Gender Lifetime Earnings Gap</h3><strong>49,8 %</strong><p>weniger Lebenseinkommen. Teilzeit und Erwerbsunterbrechungen prägen die finanzielle Zukunft.</p><small>Laut älterer Studie, zitiert von UN Women Deutschland 2025</small></div>
+  </div>
+</div></section>
+
+<section id="eigenleistung" style="background:var(--bg2)"><div class="wrap split rev">
+  <div>
+    <span class="kick">Muskelhypothek statt Eigenkapital?</span>
+    <h2>Eigenleistung zahlt sich aus</h2>
+    <p class="lead">Du musst nicht alles können. Aber du darfst dir mehr zutrauen!</p>
+    <h3>Welche Eigenleistungen erkennt die Bank an?</h3>
+    <ul class="checks">
+      <li>Malerarbeiten, Bodenbeläge, Abriss, Montage und einfache Renovierungsarbeiten können häufig als Eigenleistung berücksichtigt werden.</li>
+      <li>Die Anerkennung hängt von Bank, Umfang, Nachweisen und realistischer Bewertung ab.</li>
+    </ul>
+    <div class="note"><b>Kenne deine Grenzen!</b>Arbeiten an Statik, Elektrik, Gas und Wasser gehören in professionelle Hände.</div>
+  </div>
+  <img src="img/muskelhypothek.jpg" alt="Andrea Kopf mit Hammer und Meißel bei der Renovierung" width="700" height="874" loading="lazy">
+</div></section>
+
+<section id="own-grow-live"><div class="wrap">
+  <div class="center">
+    <span class="kick">Grow – Own – Live</span>
+    <h2>Drei Lebensräume, ein Ziel</h2>
+    <p class="lead">Frauen stärken. Lebensräume schaffen. Möglichkeiten eröffnen.</p>
+  </div>
+  <div class="grid3">
+    <div class="card pillar"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M6 22 24 7l18 15M11 18v23h26V18"/><path d="M20 27h8v8h-8z"/></svg>
+      <h3>Own</h3><p class="sub">Immobilien. Eigentum. Finanzielle Selbstbestimmung.</p>
+      <p>Ich mache Immobilienwissen verständlich, gebe Orientierung beim Kauf, Verkauf und Vermieten und ermutige Frauen, eigenes Vermögen aufzubauen.</p></div>
+    <div class="card pillar"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40V32M17 40V26M26 40V20M35 40V14M6 26 20 14l8 6L42 7M34 7h8v8"/></svg>
+      <h3>Grow</h3><p class="sub">Mut. Persönliche Entwicklung. Neue Perspektiven.</p>
+      <p>Ich ermutige Frauen, ihre Potenziale zu entdecken, Veränderungen als Chance zu begreifen und eigene Wege zu gehen.</p></div>
+    <div class="card pillar"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M24 38c-6-5-7-14 0-26 7 12 6 21 0 26z"/><path d="M24 38c-9 0-16-6-17-15 7 0 13 4 15 10M24 38c9 0 16-6 17-15-7 0-13 4-15 10"/></svg>
+      <h3>Live</h3><p class="sub">Gesundheit. Wohlbefinden. Lebensqualität.</p>
+      <p>Mit Impulsen für bewusste Ernährung, Bewegung und Selbstfürsorge – Stichwort Aloepower – inspiriere ich Frauen, sich selbst wieder mehr Raum zu geben.</p></div>
+  </div>
+</div></section>
+
+<section id="fragen" style="background:var(--bg2)"><div class="wrap">
+  <div class="center"><span class="kick">Häufige Fragen</span><h2>Gut zu wissen, bevor du loslegst</h2></div>
+  <div class="faq">
+    <details open><summary>Warum sollte ich mich als Frau mit Immobilien beschäftigen?</summary><p>Frauen verdienen, sparen und erhalten im Alter deutlich weniger als Männer. Immobilien sind ein starker Baustein für finanzielle Unabhängigkeit, langfristige Sicherheit, Gestaltungsspielraum und echte Freiheit im Leben.</p></details>
+    <details><summary>Muss ich schon wissen, wie ich meine Immobilie finanziere?</summary><p>Nein. Du musst heute noch nicht wissen, wie du deinen Immobilientraum finanzierst. Aber du solltest wissen, wofür du losgehen möchtest. Deshalb beginnen die 11 Schritte mit Phase 1: Ziele definieren.</p></details>
+    <details><summary>Wo fange ich an?</summary><p>Bei dir: Was möchtest du erreichen, wie möchtest du leben, und was ist Must-have, Nice-to-have oder No-Go? Bevor du eine Immobilie suchst, finde heraus, welches Leben du führen möchtest.</p></details>
+    <details><summary>Welche Eigenleistungen erkennt die Bank an?</summary><p>Malerarbeiten, Bodenbeläge, Abriss, Montage und einfache Renovierungsarbeiten können häufig als Eigenleistung berücksichtigt werden. Die Anerkennung hängt von Bank, Umfang, Nachweisen und realistischer Bewertung ab.</p></details>
+    <details><summary>Was sollte ich nicht selbst machen?</summary><p>Arbeiten an Statik, Elektrik, Gas und Wasser gehören in professionelle Hände.</p></details>
+    <details><summary>Wo finde ich die nächsten Schritte?</summary><p>Auf Instagram unter @andreakopf_lebensraum. Dort erscheinen die 11 Schritte Phase für Phase – Phase 2 kommt demnächst.</p></details>
+  </div>
+</div></section>
+
+<section id="instagram"><div class="wrap">
+  <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:end">
+    <div><span class="kick">Auf Instagram</span><h2 style="margin:0">Aktuelle Beiträge</h2></div>
+    <div class="gnav"><button type="button" id="prev" aria-label="Vorherige Beiträge">‹</button><button type="button" id="next" aria-label="Nächste Beiträge">›</button></div>
+  </div>
+  <div class="gallery" id="gallery"></div>
+</div></section>
+
+<section id="kontakt" class="band cta"><div class="wrap">
+  <div>
+    <span class="kick">Lass uns verbinden</span>
+    <h2>Träumst du noch … <em>oder machst du schon?</em></h2>
+    <p class="lead">Du hast eine Frage rund um Immobilien, Vermögensaufbau oder Selbstbestimmung? Schreib mir eine Nachricht – ich antworte dir persönlich per E-Mail. Gemeinsam wachsen wir.</p>
+    <p style="color:#e6c9c9">Oder folge mir auf Instagram: <a href="https://www.instagram.com/andreakopf_lebensraum/" style="color:#f1cf86;font-weight:700">@andreakopf_lebensraum</a></p>
+  </div>
+  <form class="contact" id="kform" novalidate>
+    <h3>Schreib mir</h3>
+    <label for="k-name">Name *</label><input id="k-name" name="name" autocomplete="name" required>
+    <label for="k-mail">E-Mail für meine Antwort *</label><input id="k-mail" name="email" type="email" autocomplete="email" required>
+    <label for="k-thema">Worum geht es?</label>
+    <select id="k-thema" name="thema"><option>Frage zu Immobilien</option><option>Die 11 Schritte</option><option>Eigenleistung &amp; Finanzierung</option><option>Own · Grow · Live</option><option>Etwas anderes</option></select>
+    <label for="k-text">Deine Nachricht *</label><textarea id="k-text" name="nachricht" rows="5" required></textarea>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+    <label class="ok"><input type="checkbox" id="k-ok" required> Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage verarbeitet werden.</label>
+    <button class="btn goldbtn" type="submit">Nachricht senden</button>
+    <p class="msg" id="k-msg" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#start"><img src="img/logo-hell.png" alt="Lebensraum für Frauen" width="700" height="540" loading="lazy"></a>
+      <p style="margin-top:14px">Immobilienwissen, das Frauen stärkt. Wissen teilen. Frauen vernetzen. Chancen erkennen &amp; Vermögen aufbauen. Selbstbestimmt leben.</p></div>
+    <div><h4>Wissen</h4><ul><li><a href="#ziele">Ziele definieren</a></li><li><a href="#schritte">11 Schritte zur Immobilie</a></li><li><a href="#luecken">Finanzielle Lücken</a></li><li><a href="#eigenleistung">Eigenleistung</a></li></ul></div>
+    <div><h4>Lebensraum</h4><ul><li><a href="#ueber-mich">Über mich</a></li><li><a href="#own-grow-live">Own · Grow · Live</a></li><li><a href="#fragen">Häufige Fragen</a></li><li><a href="#instagram">Instagram-Beiträge</a></li></ul></div>
+    <div><h4>Kontakt</h4><ul><li><a href="https://www.instagram.com/andreakopf_lebensraum/">Instagram: @andreakopf_lebensraum</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Lebensraum für Frauen · Andrea Kopf</span><span>Impressum · Datenschutz</span></div>
+</div></footer>
+
+<script>
+{
+// Kontaktformular → Formular-Dienst FormSubmit (formsubmit.co). Anfragen kommen als E-Mail bei Andrea an, "Antworten" geht direkt an die Absenderin.
+// HIER Andreas E-Mail eintragen, z. B. 'kontakt@beispiel.de'. Beim ersten Absenden schickt FormSubmit ihr einmalig eine Bestätigungs-Mail.
+const FORM_EMAIL='';
+const f=document.getElementById('kform'),msg=document.getElementById('k-msg'),btn=f.querySelector('button');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(f.elements._honey.value)return; // Spam-Schutz: unsichtbares Feld, nur Bots füllen es aus
+  let bad=null;
+  for(const el of f.querySelectorAll('[required]')){const ok=el.type==='checkbox'?el.checked:el.checkValidity()&&el.value.trim()!=='';el.setAttribute('aria-invalid',!ok);if(!ok&&!bad)bad=el}
+  if(bad){msg.textContent='Bitte fülle alle Pflichtfelder aus und gib eine gültige E-Mail-Adresse an.';bad.focus();return}
+  if(!FORM_EMAIL){msg.textContent='Das Formular ist noch nicht mit einem E-Mail-Postfach verbunden – deine Nachricht wurde nicht verschickt. Schreib mir bis dahin gern auf Instagram.';return}
+  const d=Object.fromEntries(new FormData(f));
+  btn.disabled=true;msg.textContent='Wird gesendet …';
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/'+encodeURIComponent(FORM_EMAIL),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({Name:d.name,'E-Mail':d.email,Thema:d.thema,Nachricht:d.nachricht,_replyto:d.email,_subject:'Neue Anfrage über die Webseite: '+d.thema,_template:'table',_captcha:'false'})});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||String(j.success)!=='true')throw new Error(j.message||r.status);
+    f.reset();msg.textContent='Danke für deine Nachricht! Ich melde mich per E-Mail bei dir.';
+  }catch(err){msg.textContent='Deine Nachricht konnte gerade nicht gesendet werden. Bitte versuch es später noch einmal oder schreib mir auf Instagram.'}
+  finally{btn.disabled=false}
+});
+f.addEventListener('input',e=>e.target.removeAttribute('aria-invalid'));
+}
+{
+const links=[...document.querySelectorAll('nav a')],ids=links.map(a=>a.hash.slice(1));
+// jede Stelle der Seite gehört zum letzten Menüpunkt davor (in Seitenreihenfolge)
+const mark=()=>{let cur='start',grp='start';for(const s of document.querySelectorAll('main section')){if(ids.includes(s.id))grp=s.id;if(s.getBoundingClientRect().top<innerHeight*.35)cur=grp}
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur='kontakt';
+  links.forEach(a=>{const on=a.hash==='#'+cur;on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(on){const n=a.parentElement;if(a.offsetLeft<n.scrollLeft||a.offsetLeft+a.offsetWidth>n.scrollLeft+n.clientWidth)n.scrollLeft=a.offsetLeft-20}})};
+addEventListener('scroll',()=>requestAnimationFrame(mark),{passive:true});mark();
+}
+{
+const posts=[
+ ['muskelhypothek','Muskelhypothek statt Eigenkapital?','DhCt2GPiO7D'],
+ ['post2','11 Schritte · Phase 1: Ziele definieren','DhAU2GAiIJk'],
+ ['post3','Adventsgeschenk: Immunpowerbank','Dge_lQFkSCx'],
+ ['post4','In 11 Schritten zur eigenen Immobilie','DgesJmjCOPI'],
+ ['ort1','Irgendwann ist kein Zeitpunkt.','DgcFfARCHrX'],
+ ['post6','Warum jede Frau sich mit Immobilien beschäftigen sollte','DgXBgW0iEGG'],
+ ['post7','Die finanziellen Lücken der Frauen','DgTNIX6CESA'],
+ ['zukunftsmut','Zukunftsmut','DgQ7B0wIDtF'],
+ ['vision','Hallo, ich bin Andrea – Own, Grow, Live','DgPVwQBCG06'],
+ ['post10','Eigentümerin ist heute.','DgLC_5do_38'],
+ ['post11','Lebensraum für Frauen','DgLC3J8I73r'],
+ ['post12','Prinzessin war gestern.','DgLCq1CoOQr'],
+ ['post13','Unsere Supportfamilie wächst weiter!','DgUDGQ2IgnA']];
+const g=document.getElementById('gallery');
+g.innerHTML=posts.map(([img,t,id])=>`<a href="https://www.instagram.com/p/${id}/"><img src="img/${img}.jpg" alt="" loading="lazy" width="700" height="875"><span>${t}</span></a>`).join('');
+const step=d=>g.scrollBy({left:d*g.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+g.tabIndex=0;g.setAttribute('aria-label','Instagram-Beiträge');
+g.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+addEventListener('claude:export',e=>e.detail.setRows('#gallery',posts.map(([,t,id])=>({Beitrag:t,Link:`https://www.instagram.com/p/${id}/`}))));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
